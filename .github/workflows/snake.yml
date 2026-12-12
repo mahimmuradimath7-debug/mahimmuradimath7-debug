@@ -2,7 +2,6 @@ name: Generate Contribution Snake
 
 on:
   schedule:
-    # Refresh every 12 hours to keep the contribution grid current
     - cron: "0 */12 * * *"
   workflow_dispatch:
   push:
@@ -18,13 +17,13 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate cyber-themed contribution snake SVGs
+      - name: Generate lavender contribution snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake-dark.svg?palette=github-dark&color_snake=#00ff41&color_dots=#161b22,#0e4429,#006d32,#26a641,#39d353
-            dist/snake-light.svg?palette=github-light&color_snake=#00b33c
+            dist/snake-light.svg?palette=github-light&color_snake=#7C5CFC&color_dots=#F3EFFB,#E6E0FA,#CFC3F7,#B9A7F5,#7C5CFC
+            dist/snake-dark.svg?palette=github-dark&color_snake=#B9A7F5&color_dots=#1A1628,#2E2647,#4E3D80,#7C5CFC,#B9A7F5
 
       - name: Deploy SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4

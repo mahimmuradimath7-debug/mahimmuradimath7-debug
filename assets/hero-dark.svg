@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" width="100%" height="100%" role="img" aria-label="Mahim S Muradimath — Building intelligent systems, thoughtfully.">
+  <defs>
+    <linearGradient id="cardBg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1C172B"/>
+      <stop offset="100%" stop-color="#141020"/>
+    </linearGradient>
+    <radialGradient id="orbGradA-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7C5CFC" stop-opacity="0.24"/>
+      <stop offset="65%" stop-color="#7C5CFC" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#7C5CFC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbGradB-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#B9A7F5" stop-opacity="0.14"/>
+      <stop offset="65%" stop-color="#B9A7F5" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#B9A7F5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topSpec-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B9A7F5" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#B9A7F5" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#B9A7F5" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="heroClip-dark">
+      <rect x="14" y="10" width="812" height="214" rx="26"/>
+    </clipPath>
+  </defs>
+  <style>
+    .sf { font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif; }
+    @keyframes floatA {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(18px, 10px); }
+    }
+    @keyframes floatB {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(-18px, -10px); }
+    }
+    .orb-a { animation: floatA 14s ease-in-out infinite; }
+    .orb-b { animation: floatB 16s ease-in-out infinite; }
+  </style>
+
+  <rect x="13" y="16" width="814" height="214" rx="27" fill="#000000" fill-opacity="0.14"/>
+  <rect x="14" y="13" width="812" height="214" rx="26" fill="#000000" fill-opacity="0.26"/>
+  <rect x="14" y="10" width="812" height="214" rx="26" fill="url(#cardBg-dark)" stroke="#2F274A" stroke-width="1.2"/>
+
+  <g clip-path="url(#heroClip-dark)">
+    <circle class="orb-a" cx="155" cy="44" r="190" fill="url(#orbGradA-dark)"/>
+    <circle class="orb-b" cx="695" cy="195" r="215" fill="url(#orbGradB-dark)"/>
+    <line x1="60" y1="11" x2="780" y2="11" stroke="url(#topSpec-dark)" stroke-width="1.5"/>
+  </g>
+
+  <g text-anchor="middle">
+    <rect x="210" y="34" width="420" height="27" rx="13.5" fill="#272040"/>
+    <text x="420" y="51.5" class="sf" font-size="12" font-weight="600" fill="#C9BAFA" letter-spacing="0.15">
+      6th Sem CSE · Hirasugar Institute of Technology
+    </text>
+
+    <text x="420" y="114" class="sf" font-size="42" font-weight="600" fill="#F4F1FF" letter-spacing="-1.1">
+      Mahim S Muradimath
+    </text>
+
+    <text x="420" y="150" class="sf" font-size="18.5" font-weight="400" fill="#AEA4CF" letter-spacing="-0.2">
+      Building intelligent systems, thoughtfully.
+    </text>
+
+    <text x="420" y="188" class="sf" font-size="13.5" font-weight="500" fill="#9D84FF" letter-spacing="0.1">
+      AI / ML   ·   Full-Stack Development   ·   Unix &amp; Systems Programming
+    </text>
+  </g>
+</svg>

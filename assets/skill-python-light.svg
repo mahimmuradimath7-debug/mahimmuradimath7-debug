@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 126 46" width="126" height="46" role="img" aria-label="Python">
+  <style>.sf { font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif; }</style>
+  <rect x="5" y="10" width="116" height="35" rx="18.5" fill="#2D2250" fill-opacity="0.03"/>
+  <rect x="6" y="7" width="114" height="35" rx="17.5" fill="#2D2250" fill-opacity="0.04"/>
+  <rect x="6" y="4" width="114" height="35" rx="17.5" fill="#FFFFFF" stroke="#E6E0FA" stroke-width="1.2"/>
+  <circle cx="23" cy="21.5" r="3.8" fill="#7C5CFC"/>
+  <text x="70.0" y="26" text-anchor="middle" class="sf" font-size="13.5" font-weight="600" fill="#2D2250">Python</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 84" width="100%" height="100%" role="img" aria-label="Core Stack — Languages and platforms I build with">
+  <defs>
+    <linearGradient id="divLine-skills-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B9A7F5" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#E6E0FA" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#B9A7F5" stop-opacity="0.85"/>
+      <stop offset="78%" stop-color="#E6E0FA" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#B9A7F5" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>.sf { font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif; }</style>
+  <line x1="16" y1="12" x2="764" y2="12" stroke="url(#divLine-skills-light)" stroke-width="1.2"/>
+  <text x="390" y="48" text-anchor="middle" class="sf" font-size="25" font-weight="600" fill="#2D2250" letter-spacing="-0.5">Core Stack</text>
+  <text x="390" y="72" text-anchor="middle" class="sf" font-size="14" font-weight="400" fill="#615585">Languages and platforms I build with</text>
+</svg>

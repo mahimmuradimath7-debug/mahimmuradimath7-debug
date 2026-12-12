@@ -1,123 +1,234 @@
 <p align="center">
-  <img src="./assets/hero-banner.svg" width="100%" alt="Mahim S Muradimath — AI/ML, Full-Stack & Unix Systems Banner" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/avatar-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/avatar-light.png" />
+    <img src="./assets/avatar-light.png" width="136" alt="Portrait of Mahim S Muradimath" />
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1400&color=00FF41&center=true&vCenter=true&width=780&lines=%3E+.%2Fwhoami+--role+%226th+Sem+CSE+%40+Hirasugar+Institute+of+Technology%22;%3E+.%2Ffocus+--domains+%22AI%2FML+Systems+%7C+Full-Stack+%7C+Unix+Internals%22;%3E+.%2Fresearch+--pub+%22CLARITY-3D+Lunar+Mapping+(IEEE+Paper)%22;%3E+.%2Fstatus+--availability+%22Open+to+Internships+%26+Collaborations%22" alt="Typing Terminal Status" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img src="./assets/hero-light.svg" width="100%" alt="Mahim S Muradimath — Building intelligent systems, thoughtfully." />
+  </picture>
+</p>
+
+<p align="center">
+  <a href="mailto:mahimmuradimath7@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" />
+      <img src="./assets/btn-email-light.svg" height="36" alt="Email Mahim S Muradimath" />
+    </picture>
+  </a>
+  <a href="https://www.linkedin.com/in/mahim-muradimath">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" />
+      <img src="./assets/btn-linkedin-light.svg" height="36" alt="LinkedIn Profile" />
+    </picture>
+  </a>
+  <a href="https://instagram.com/mahim_photopedia_">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-instagram-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-instagram-light.svg" />
+      <img src="./assets/btn-instagram-light.svg" height="36" alt="Instagram Profile" />
+    </picture>
   </a>
 </p>
 
+<br />
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/mahim-muradimath"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00FF41" alt="LinkedIn" /></a>
-  <a href="mailto:mahimmuradimath7@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00E5FF" alt="Email" /></a>
-  <a href="https://github.com/mahimmuradimath7-debug?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0D1117?style=for-the-badge&logo=github&logoColor=00FF41" alt="GitHub Repositories" /></a>
-  <a href="https://instagram.com/mahim_photopedia_"><img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=00E5FF" alt="Instagram" /></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-work-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-work-light.svg" />
+    <img src="./assets/divider-work-light.svg" width="100%" alt="Selected Work" />
+  </picture>
 </p>
-
----
-
-## `> whoami` // Operator Dossier
 
 <table>
   <tr>
-    <td width="240" align="center">
-      <img src="./assets/profile-hud.png" width="215" alt="Mahim S Muradimath" />
+    <td width="50%">
+      <a href="https://github.com/mahimmuradimath7-debug/CLARITY-3D">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-clarity-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-clarity-light.svg" />
+          <img src="./assets/card-clarity-light.svg" width="100%" alt="CLARITY-3D / LunarFusion — Lunar image registration and 3D mapping (IEEE paper)" />
+        </picture>
+      </a>
     </td>
-    <td align="left">
-<pre><code>mahim@unix-node ~ $ cat /etc/operator.conf
-
-USER     :: Mahim S Muradimath
-ROLE     :: 6th Sem CSE Student
-COLLEGE  :: Hirasugar Institute of Technology
-FOCUS    :: AI/ML | Full-Stack | Unix Systems
-RESEARCH :: CLARITY-3D (IEEE Paper)
-STATUS   :: [OPEN] Internships &amp; Collaborations
-CONTACT  :: mahimmuradimath7@gmail.com</code></pre>
+    <td width="50%">
+      <a href="https://github.com/mahimmuradimath7-debug/AI-Exam-Evaluator">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-ai-exam-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-ai-exam-light.svg" />
+          <img src="./assets/card-ai-exam-light.svg" width="100%" alt="AI Exam Evaluator — Autonomous exam paper grading" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/mahimmuradimath7-debug/PricePulse">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-pricepulse-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-pricepulse-light.svg" />
+          <img src="./assets/card-pricepulse-light.svg" width="100%" alt="PricePulse — Dynamic pricing engine" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/mahimmuradimath7-debug/RadiaSense">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-radiasense-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-radiasense-light.svg" />
+          <img src="./assets/card-radiasense-light.svg" width="100%" alt="RadiaSense — AI-based analysis project" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/mahimmuradimath7-debug/DocuMind">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-documind-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-documind-light.svg" />
+          <img src="./assets/card-documind-light.svg" width="100%" alt="DocuMind — RAG-powered document assistant" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/mahimmuradimath7-debug/DemandCast">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-demandcast-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-demandcast-light.svg" />
+          <img src="./assets/card-demandcast-light.svg" width="100%" alt="DemandCast — Demand forecasting" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/mahimmuradimath7-debug/SentinelGuard">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-sentinelguard-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-sentinelguard-light.svg" />
+          <img src="./assets/card-sentinelguard-light.svg" width="100%" alt="SentinelGuard — Security / anomaly detection" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/mahimmuradimath7-debug/Zombie-Orphan">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-zombie-orphan-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-zombie-orphan-light.svg" />
+          <img src="./assets/card-zombie-orphan-light.svg" width="100%" alt="Zombie & Orphan Process Tool — Unix system programming demo in C" />
+        </picture>
+      </a>
     </td>
   </tr>
 </table>
 
----
-
-## `> ls -la ~/deployments` // Systems, AI & Research
-
-| Module | Domain | Scope |
-| :--- | :---: | :--- |
-| **`CLARITY-3D`** | `RESEARCH · CV` | Lunar image registration and 3D surface mapping *(IEEE paper)* |
-| **`SentinelGuard`** | `SECURITY · ML` | Security monitoring & anomaly detection system |
-| **`DocuMind`** | `AI · RAG` | Retrieval-Augmented Generation document assistant |
-| **`AI-Exam-Evaluator`** | `AI · NLP` | Autonomous exam paper grading system |
-| **`RadiaSense`** | `AI · ANALYSIS` | AI-driven analysis engine |
-| **`PricePulse`** | `ML · ENGINE` | Dynamic pricing optimization engine |
-| **`DemandCast`** | `ML · FORECAST` | Demand forecasting pipeline |
-| **`Zombie-Orphan`** | `UNIX · C` | Low-level Unix process lifecycle demo tool in C |
-
-<details>
-  <summary><code>$ ls -la ~/projects — terminal listing</code></summary>
-
-```bash
-mahim@unix-node:~/projects$ ls -la
-drwxr-xr-x  CLARITY-3D         # lunar image registration + 3D mapping (IEEE paper)
-drwxr-xr-x  SentinelGuard      # security / anomaly detection
-drwxr-xr-x  DocuMind           # RAG document assistant
-drwxr-xr-x  AI-Exam-Evaluator  # autonomous exam paper grading
-drwxr-xr-x  RadiaSense         # AI analysis project
-drwxr-xr-x  PricePulse         # dynamic pricing engine
-drwxr-xr-x  DemandCast         # demand forecasting
-drwxr-xr-x  Zombie-Orphan      # process demo tool in C
-```
-
-</details>
-
-<p align="right">
-  <a href="https://github.com/mahimmuradimath7-debug?tab=repositories"><code>[ Explore All Repositories ↗ ]</code></a>
-</p>
-
----
-
-## `> cat /etc/stack.conf` // Core Tooling & Architecture
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Systems &amp; Core</strong>
-      <br /><br />
-      <img src="https://img.shields.io/badge/C-0D1117?style=for-the-badge&logo=c&logoColor=00FF41" alt="C" />
-      <img src="https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=00FF41" alt="Linux" />
-      <img src="https://img.shields.io/badge/Bash-0D1117?style=for-the-badge&logo=gnubash&logoColor=00E5FF" alt="GNU Bash" />
-      <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=00FF41" alt="Git" />
-    </td>
-    <td width="50%" valign="top">
-      <strong>AI / ML &amp; Full-Stack</strong>
-      <br /><br />
-      <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00FF41" alt="Python" />
-      <img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=00E5FF" alt="React" />
-    </td>
-  </tr>
-</table>
-
----
-
-## `> ./telemetry.sh --live` // GitHub Activity & Contribution Matrix
+<br />
 
 <p align="center">
-  <img height="168" src="https://github-stats-extended.vercel.app/api?username=mahimmuradimath7-debug&show_icons=true&bg_color=0d1117&title_color=00ff41&icon_color=00e5ff&text_color=e6edf3&border_color=1f2937" alt="Mahim GitHub Stats" />
-  <img height="168" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mahimmuradimath7-debug&layout=compact&bg_color=0d1117&title_color=00ff41&text_color=e6edf3&border_color=1f2937" alt="Top Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-skills-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-skills-light.svg" />
+    <img src="./assets/divider-skills-light.svg" width="100%" alt="Core Stack" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=mahimmuradimath7-debug&background=0d1117&border=1f2937&stroke=1f2937&ring=00ff41&fire=00ff41&currStreakLabel=00e5ff&currStreakNum=e6edf3&sideNums=e6edf3&sideLabels=8b949e&dates=8b949e" alt="GitHub Streak Stats" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-python-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-python-light.svg" />
+    <img src="./assets/skill-python-light.svg" height="40" alt="Python" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-c-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-c-light.svg" />
+    <img src="./assets/skill-c-light.svg" height="40" alt="C" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-react-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-react-light.svg" />
+    <img src="./assets/skill-react-light.svg" height="40" alt="React" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-linux-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-linux-light.svg" />
+    <img src="./assets/skill-linux-light.svg" height="40" alt="Linux" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-git-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-git-light.svg" />
+    <img src="./assets/skill-git-light.svg" height="40" alt="Git" />
+  </picture>
+</p>
+
+<br />
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-activity-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-activity-light.svg" />
+    <img src="./assets/divider-activity-light.svg" width="100%" alt="Activity" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=mahimmuradimath7-debug&show_icons=true&bg_color=181426&title_color=B9A7F5&text_color=F4F1FF&icon_color=7C5CFC&border_color=2E2748&hide_border=false&border_radius=20" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=mahimmuradimath7-debug&show_icons=true&bg_color=FAF8FF&title_color=7C5CFC&text_color=2D2250&icon_color=B9A7F5&border_color=E6E0FA&hide_border=false&border_radius=20" />
+    <img src="https://github-readme-stats.vercel.app/api?username=mahimmuradimath7-debug&show_icons=true&bg_color=FAF8FF&title_color=7C5CFC&text_color=2D2250&icon_color=B9A7F5&border_color=E6E0FA&hide_border=false&border_radius=20" height="172" alt="Mahim S Muradimath GitHub Stats" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=mahimmuradimath7-debug&layout=compact&bg_color=181426&title_color=B9A7F5&text_color=F4F1FF&border_color=2E2748&hide_border=false&border_radius=20" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=mahimmuradimath7-debug&layout=compact&bg_color=FAF8FF&title_color=7C5CFC&text_color=2D2250&border_color=E6E0FA&hide_border=false&border_radius=20" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahimmuradimath7-debug&layout=compact&bg_color=FAF8FF&title_color=7C5CFC&text_color=2D2250&border_color=E6E0FA&hide_border=false&border_radius=20" height="172" alt="Most Used Languages" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=mahimmuradimath7-debug&background=181426&border=2E2748&stroke=2E2748&ring=B9A7F5&fire=7C5CFC&currStreakLabel=B9A7F5&currStreakNum=F4F1FF&sideNums=F4F1FF&sideLabels=AEA4CF&dates=AEA4CF&border_radius=20" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=mahimmuradimath7-debug&background=FAF8FF&border=E6E0FA&stroke=E6E0FA&ring=7C5CFC&fire=7C5CFC&currStreakLabel=7C5CFC&currStreakNum=2D2250&sideNums=2D2250&sideLabels=615585&dates=615585&border_radius=20" />
+    <img src="https://streak-stats.demolab.com?user=mahimmuradimath7-debug&background=FAF8FF&border=E6E0FA&stroke=E6E0FA&ring=7C5CFC&fire=7C5CFC&currStreakLabel=7C5CFC&currStreakNum=2D2250&sideNums=2D2250&sideLabels=615585&dates=615585&border_radius=20" alt="GitHub Contribution Streak" />
+  </picture>
+</p>
+
+<br />
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-contributions-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-contributions-light.svg" />
+    <img src="./assets/divider-contributions-light.svg" width="100%" alt="Contributions" />
+  </picture>
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahimmuradimath7-debug/mahimmuradimath7-debug/output/snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mahimmuradimath7-debug/mahimmuradimath7-debug/output/snake-light.svg" />
-    <img src="https://raw.githubusercontent.com/mahimmuradimath7-debug/mahimmuradimath7-debug/output/snake-dark.svg" width="100%" alt="Contribution Snake Animation" />
+    <img src="https://raw.githubusercontent.com/mahimmuradimath7-debug/mahimmuradimath7-debug/output/snake-light.svg" width="100%" alt="Contribution Graph Snake Animation" />
   </picture>
 </p>
 
+<br />
+
 <p align="center">
-  <img src="./assets/footer-banner.svg" width="100%" alt="EOF Connection Footer" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+    <img src="./assets/footer-light.svg" width="100%" alt="Mahim S Muradimath" />
+  </picture>
 </p>

@@ -30,9 +30,10 @@ This repository implements a calm, minimalist soft-lavender profile design with 
 - `assets/btn-{email,linkedin,instagram}-{light,dark}.svg` — Pill action buttons.
 - `assets/divider-{work,skills,activity,contributions}-{light,dark}.svg` — Gradient hairline dividers and centered section headers.
 - `assets/card-*-{light,dark}.svg` — 2-column Selected Work cards (`540×166` viewBox).
-- `assets/skill-*-{light,dark}.svg` — Minimal lavender skill pills.
+- `assets/skill-*-{light,dark}.svg` — Minimal lavender skill pills with official brand logos organized by category.
 - `assets/footer-{light,dark}.svg` — Minimal closing colophon.
 - `.github/workflows/snake.yml` — Generates `snake-light.svg` and `snake-dark.svg` on the `output` branch in matching lavender dot/snake palettes.
+- `.github/workflows/tulkun.yml` — Generates `tulkun/tulkun.gif`, `tulkun/tulkun.webp`, and `tulkun/share-card.webp` on the `tulkun` branch via `git-tulkun` from annual GitHub contributions and language colors.
 
 ## How to Edit Cards & Links
 

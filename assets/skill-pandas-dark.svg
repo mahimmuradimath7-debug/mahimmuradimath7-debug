@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 46" width="112" height="46" role="img" aria-label="Pandas">
+  <style>.sf { font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif; }</style>
+  <rect x="5" y="10" width="102" height="35" rx="18.5" fill="#000000" fill-opacity="0.14"/>
+  <rect x="6" y="7" width="100" height="35" rx="17.5" fill="#000000" fill-opacity="0.26"/>
+  <rect x="6" y="4" width="100" height="35" rx="17.5" fill="#1C172B" stroke="#2F274A" stroke-width="1.2"/>
+  <g transform="translate(15.000, 12.000) scale(0.14844)">
+    <path fill="#F4F1FF" d="M46.236 7.567h13.99v29.047h-13.99Zm0 59.668h13.99V96.28h-13.99Z"/><path fill="#ffca00" d="M46.236 45.092h13.99v13.705h-13.99Z"/><path fill="#F4F1FF" d="M23.763 31.446h13.989V128h-13.99ZM68.245 91.2h13.99v29.046h-13.99Zm0-59.72h13.99v29.047h-13.99Z"/><path fill="#e70488" d="M68.245 69.011h13.99v13.705h-13.99Z"/><path fill="#F4F1FF" d="M90.248 0h13.99v96.554h-13.99Z"/>
+  </g>
+  <text x="67.0" y="26" text-anchor="middle" class="sf" font-size="13.5" font-weight="600" fill="#F4F1FF">Pandas</text>
+</svg>

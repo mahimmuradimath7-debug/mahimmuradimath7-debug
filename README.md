@@ -141,35 +141,201 @@
   </picture>
 </p>
 
+<p align="center"><strong>💻 Programming Languages</strong></p>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-python-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/skill-python-light.svg" />
-    <img src="./assets/skill-python-light.svg" height="40" alt="Python" />
+    <img src="./assets/skill-python-light.svg" height="38" alt="Python" />
   </picture>
   &nbsp;
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-c-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/skill-c-light.svg" />
-    <img src="./assets/skill-c-light.svg" height="40" alt="C" />
+    <img src="./assets/skill-c-light.svg" height="38" alt="C" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-cpp-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-cpp-light.svg" />
+    <img src="./assets/skill-cpp-light.svg" height="38" alt="C++" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-typescript-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-typescript-light.svg" />
+    <img src="./assets/skill-typescript-light.svg" height="38" alt="TypeScript" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-javascript-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-javascript-light.svg" />
+    <img src="./assets/skill-javascript-light.svg" height="38" alt="JavaScript" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-html5-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-html5-light.svg" />
+    <img src="./assets/skill-html5-light.svg" height="38" alt="HTML5" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-css3-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-css3-light.svg" />
+    <img src="./assets/skill-css3-light.svg" height="38" alt="CSS3" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-bash-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-bash-light.svg" />
+    <img src="./assets/skill-bash-light.svg" height="38" alt="Bash" />
+  </picture>
+</p>
+
+<p align="center"><strong>🤖 AI / ML / Computer Vision</strong></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-pytorch-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-pytorch-light.svg" />
+    <img src="./assets/skill-pytorch-light.svg" height="38" alt="PyTorch" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-opencv-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-opencv-light.svg" />
+    <img src="./assets/skill-opencv-light.svg" height="38" alt="OpenCV" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-scikitlearn-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-scikitlearn-light.svg" />
+    <img src="./assets/skill-scikitlearn-light.svg" height="38" alt="Scikit-learn" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-numpy-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-numpy-light.svg" />
+    <img src="./assets/skill-numpy-light.svg" height="38" alt="NumPy" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-pandas-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-pandas-light.svg" />
+    <img src="./assets/skill-pandas-light.svg" height="38" alt="Pandas" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-scipy-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-scipy-light.svg" />
+    <img src="./assets/skill-scipy-light.svg" height="38" alt="SciPy" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-huggingface-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-huggingface-light.svg" />
+    <img src="./assets/skill-huggingface-light.svg" height="38" alt="Hugging Face" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-jupyter-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-jupyter-light.svg" />
+    <img src="./assets/skill-jupyter-light.svg" height="38" alt="Jupyter" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-matplotlib-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-matplotlib-light.svg" />
+    <img src="./assets/skill-matplotlib-light.svg" height="38" alt="Matplotlib" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-plotly-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-plotly-light.svg" />
+    <img src="./assets/skill-plotly-light.svg" height="38" alt="Plotly" />
+  </picture>
+</p>
+
+<p align="center"><strong>⚙️ Backend / Databases / Tools</strong></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-fastapi-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-fastapi-light.svg" />
+    <img src="./assets/skill-fastapi-light.svg" height="38" alt="FastAPI" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-flask-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-flask-light.svg" />
+    <img src="./assets/skill-flask-light.svg" height="38" alt="Flask" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-nodejs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-nodejs-light.svg" />
+    <img src="./assets/skill-nodejs-light.svg" height="38" alt="Node.js" />
   </picture>
   &nbsp;
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-react-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/skill-react-light.svg" />
-    <img src="./assets/skill-react-light.svg" height="40" alt="React" />
+    <img src="./assets/skill-react-light.svg" height="38" alt="React" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-nextjs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-nextjs-light.svg" />
+    <img src="./assets/skill-nextjs-light.svg" height="38" alt="Next.js" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-streamlit-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-streamlit-light.svg" />
+    <img src="./assets/skill-streamlit-light.svg" height="38" alt="Streamlit" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-postgresql-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-postgresql-light.svg" />
+    <img src="./assets/skill-postgresql-light.svg" height="38" alt="PostgreSQL" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-sqlite-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-sqlite-light.svg" />
+    <img src="./assets/skill-sqlite-light.svg" height="38" alt="SQLite" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-redis-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-redis-light.svg" />
+    <img src="./assets/skill-redis-light.svg" height="38" alt="Redis" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-supabase-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-supabase-light.svg" />
+    <img src="./assets/skill-supabase-light.svg" height="38" alt="Supabase" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-docker-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skill-docker-light.svg" />
+    <img src="./assets/skill-docker-light.svg" height="38" alt="Docker" />
   </picture>
   &nbsp;
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-linux-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/skill-linux-light.svg" />
-    <img src="./assets/skill-linux-light.svg" height="40" alt="Linux" />
+    <img src="./assets/skill-linux-light.svg" height="38" alt="Linux" />
   </picture>
   &nbsp;
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-git-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/skill-git-light.svg" />
-    <img src="./assets/skill-git-light.svg" height="40" alt="Git" />
+    <img src="./assets/skill-git-light.svg" height="38" alt="Git" />
   </picture>
 </p>
 
@@ -221,6 +387,12 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mahimmuradimath7-debug/mahimmuradimath7-debug/output/snake-light.svg" />
     <img src="https://raw.githubusercontent.com/mahimmuradimath7-debug/mahimmuradimath7-debug/output/snake-light.svg" width="100%" alt="Contribution Graph Snake Animation" />
   </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/PramudithaN/git-tulkun">
+    <img src="https://raw.githubusercontent.com/mahimmuradimath7-debug/mahimmuradimath7-debug/tulkun/tulkun/tulkun.gif" width="640" alt="Live git-tulkun rendered from @mahimmuradimath7-debug's GitHub activity" />
+  </a>
 </p>
 
 <br />

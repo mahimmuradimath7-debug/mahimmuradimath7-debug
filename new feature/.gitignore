@@ -1,0 +1,4 @@
+/target
+/tulkun
+*.tmp
+snapshot.json
